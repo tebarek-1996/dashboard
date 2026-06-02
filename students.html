@@ -1,0 +1,914 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>كافة الطلاب</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+        integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="assest/css/bootstrap.css">
+    <link rel="stylesheet" href="assest/css/custom.css">
+    <link rel="stylesheet" href="assest/css/style.css">
+</head>
+
+<body>
+
+    <body>
+
+
+        <div class="main-wrapper">
+            <nav class="fixed-top">
+                <header class="header d-flex justify-content-between py-1 ">
+                    <div class="right-header d-flex align-items-center gap-3">
+                        <div class="logo d-none d-md-block">
+                            <a href="/">لوحة تحكم الأكاديمية</a>
+
+                        </div>
+                        <div class="px-3">
+                            <a href="#"> <i class="fa-solid fa-chart-bar" id="sidebar-toggle"></i></a>
+                        </div>
+                        <form action="" class=" d-none d-md-block">
+                            <input type="text" class="form-control" placeholder="ابحث في لوحة التحكم">
+                        </form>
+                    </div>
+                    <div class="left-header d-flex align-items-center gap-3 px-3">
+                        <div class="icons d-flex gap-3">
+                            <div class="messages-container position-relative messages " id="messages-container">
+                                <i class="fa-regular fa-envelope"></i>
+                                <ul class="messages-area position-absolute text-center" id="messages-area">
+                                    <div class="messages-header">
+                                        <h3>أحدث الرسائل</h3>
+                                    </div>
+                                    <li class="d-flex align-items-center justify-content-between">
+                                        <div class="d-flex gap-3 item-menu-left">
+                                            <img src="assest/images/nur.png" alt="img">
+                                            <h4>نور يونس</h4>
+                                        </div>
+                                        <i class="fa-regular fa-comment"></i>
+                                    </li>
+                                    <li class="d-flex align-items-center justify-content-between">
+                                        <div class="d-flex gap-3 item-menu-left">
+                                            <img src="assest/images/mosa.png" alt="img">
+                                            <h4>موسى حلبي</h4>
+                                        </div>
+                                        <i class="fa-regular fa-comment"></i>
+                                    </li>
+                                    <li class="d-flex align-items-center justify-content-between">
+                                        <div class="d-flex gap-3 item-menu-left">
+                                            <img src="assest/images/sara.png" alt="img">
+                                            <h4>سارة علي</h4>
+                                        </div>
+                                        <i class="fa-regular fa-comment"></i>
+                                    </li>
+                                    <li class="d-flex align-items-center justify-content-between">
+                                        <div class="d-flex gap-3 item-menu-left">
+                                            <img src="assest/images/ali.png" alt="img">
+                                            <h4>علي خطيب</h4>
+                                        </div>
+                                        <i class="fa-regular fa-comment"></i>
+                                    </li>
+
+
+                                    <div class="total-messages">
+                                        <h4><a href="">كافة الرسائل</a></h4>
+                                    </div>
+                                </ul>
+                            </div>
+
+
+                            <div class="bell-container position-relative bell" id="bell-container">
+                                <i class="fa-regular fa-bell"></i>
+                                <ul class="bell-area position-absolute " id="bell-area">
+                                    <div class="bell-header text-center">
+                                        <h3> التنبيهات</h3>
+                                    </div>
+                                    <li>
+                                        <div class="bell-head">
+                                            <h4>تم الإبلاغ عن مشكلة في الدرس رقم 3</h4>
+                                        </div>
+                                    </li>
+                                    <li>
+                                        <div class="bell-head">
+                                            <h4>تم إرسال نتائج اختبار اللغة التركية</h4>
+                                        </div>
+                                    </li>
+                                    <li>
+                                        <div class="bell-head">
+                                            <h4>طالب جديد سجل في الدورة : أحمد علي</h4>
+                                        </div>
+                                    </li>
+                                    <div class="bell-messages  d-flex align-items-center justify-content-center">
+                                        <h4><a href="">كافة التنبيهات</a></h4>
+                                        <i class="fa-solid fa-bell" style="color: gold; font-size: 18px;"></i>
+                                    </div>
+                                </ul>
+                            </div>
+
+
+                        </div>
+                        <div class="avatar">
+                            <img src="assest/images/NUR.jfif" alt="img">
+                        </div>
+                        <a data-bs-toggle="offcanvas" href="#users-online"><i
+                                class="fa-solid fa-bars-staggered active-users"></i> </a>
+                    </div>
+                </header>
+            </nav>
+
+
+            <div class="sidebar" id="sidebar">
+                <div class="profile">
+
+                    <img src="assest/images/NUR.jfif" alt="img " width="80">
+                    <h3>نور المحمد</h3>
+                </div>
+                <ul class="ul-sidebar">
+                    <li class="mb-2 active">
+                        <i class="fa-solid fa-house-user fs-5"></i>
+                        <a href="index.html" class="m-r-10">الصفحة الرئيسية</a>
+                    </li>
+
+                    <li class="mb-2">
+                        <i class="fas fa-box-open"></i>
+                        <a href="" class="m-r-10">الكورسات</a>
+                    </li>
+
+                    <li class="mb-2">
+                        <i class="fas fa-user-graduate"></i>
+                        <a href="students.html" class="m-r-10">كافة الطلاب</a>
+                    </li>
+                    <li class="mb-2">
+                        <i class="fas fa-chalkboard-teacher"></i>
+                        <a href="" class="m-r-10">المدرسين</a>
+                    </li>
+                    </li>
+                    <li class="mb-2">
+                        <i class="fas fa-users-cog"></i>
+                        <a href="" class="m-r-10">المستخدمون</a>
+                    </li>
+                    <li class="mb-2">
+                        <i class="fas fa-users-cog"></i>
+                        <a href="blog.html" class="m-r-10">المدونة</a>
+                    </li>
+
+                    </li>
+                    <li class="mb-2">
+                        <i class="fas fa-cog"></i>
+                        <a href="" class="m-r-10">الإعدادات</a>
+                    </li>
+                    </li>
+                    <li class="mb-2">
+                        <i class="fas fa-key"></i>
+                        <a href="" class="m-r-10">الصلاحيات</a>
+                    </li>
+
+
+
+
+                </ul>
+            </div>
+            <div class="content p-3" id="content">
+                <div class="inner-content">
+                    <div class="container-fluid">
+                        <h4>كافة الطلاب</h4>
+                        <button type="button" class="btn btn-add mb-2" data-bs-toggle="modal"
+                            data-bs-target="#add-student">
+                            اضافة طالب جديد
+                        </button>
+                        <div class="row">
+                            <div class="col">
+                                <div class="card p-3">
+
+                                    <table id="example" class="table table-hover table-striped display">
+                                        <thead>
+                                            <tr>
+                                                <th scope="col">#</th>
+                                                <th scope="col">اسم الطالب</th>
+                                                <th scope="col">البريد</th>
+                                                <th scope="col">الهاتف</th>
+                                                <th scope="col">الحالة</th>
+                                                <th scope="col">الصورة</th>
+                                                <th scope="col">العمليات</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+
+                                            <tr>
+                                                <th scope="row">1</th>
+                                                <td> علي محمد</td>
+                                                <td>ali.mohamed@gmail.com</td>
+
+                                                <td>0551234567</td>
+                                                <td>
+                                                    <div style="width: 10px; height: 10px;"
+                                                        class="spinner-border  btns-add " role="status">
+                                                        <span class="visually-hidden">Loading...</span>
+                                                    </div>
+                                                    فعال
+                                                </td>
+                                                <td>
+                                                    <img class="rounded-circle" width="50" src="assest/images/ali.png"
+                                                        alt="img">
+                                                </td>
+                                                <td>
+                                                    <div class="dropdown">
+                                                        <button class="btn btn-add btn-sm dropdown-toggle" type="button"
+                                                            data-bs-toggle="dropdown" aria-expanded="false">
+                                                            العمليات
+                                                        </button>
+                                                        <ul class="dropdown-menu">
+                                                            <li><a class="dropdown-item" data-bs-toggle="modal"
+                                                                    href="#delete-student">حذف</a></li>
+                                                            <li><a class="dropdown-item" href="#">التفاصيل</a></li>
+                                                            <li><a class="dropdown-item" data-bs-toggle="modal"
+                                                                    href="#edit-student">تعديل</a></li>
+                                                            <li><a class="dropdown-item" href="#">اضافة فاتورة</a></li>
+                                                            <li><a class="dropdown-item" href="#">شهادة</a></li>
+                                                        </ul>
+                                                    </div>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <th scope="row">1</th>
+                                                <td>سارة أحمد</td>
+                                                <td>sara.ahmed@hotmail.com</td>
+                                                <td>0552345678</td>
+                                                <td>
+                                                    <div style="width: 10px; height: 10px;"
+                                                        class="spinner-border  btns-add " role="status">
+                                                        <span class="visually-hidden">Loading...</span>
+                                                    </div>
+                                                    فعال
+
+                                                </td>
+                                                <td>
+                                                    <img class="rounded-circle" width="50" src="assest/images/sara.png"
+                                                        alt="img">
+                                                </td>
+                                                <td>
+                                                    <div class="dropdown">
+                                                        <button class="btn btn-add btn-sm dropdown-toggle" type="button"
+                                                            data-bs-toggle="dropdown" aria-expanded="false">
+                                                            العمليات
+                                                        </button>
+                                                        <ul class="dropdown-menu">
+                                                            <li><a class="dropdown-item" data-bs-toggle="modal"
+                                                                    href="#delete-student">حذف</a></li>
+                                                            <li><a class="dropdown-item" href="#">التفاصيل</a></li>
+                                                            <li><a class="dropdown-item" data-bs-toggle="modal"
+                                                                    href="#edit-student">تعديل</a></li>
+                                                            <li><a class="dropdown-item" href="#">اضافة فاتورة</a></li>
+                                                            <li><a class="dropdown-item" href="#">شهادة</a></li>
+                                                        </ul>
+                                                    </div>
+
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <th scope="row">1</th>
+                                                <td>خالد إبراهيم</td>
+                                                <td>khalid.ibrahim@yahoo.com</td>
+                                                <td>0553456789</td>
+                                                <td>
+                                                    <div style="width: 10px; height: 10px;"
+                                                        class="spinner-border btns-add " role="status">
+                                                        <span class="visually-hidden">Loading...</span>
+                                                    </div>
+                                                    فعال
+                                                </td>
+                                                <td>
+                                                    <img class="rounded-circle" width="50"
+                                                        src="assest/images/khaled.png" alt="img">
+                                                </td>
+                                                <td>
+                                                    <div class="dropdown">
+                                                        <button class="btn btn-add btn-sm dropdown-toggle" type="button"
+                                                            data-bs-toggle="dropdown" aria-expanded="false">
+                                                            العمليات
+                                                        </button>
+                                                        <ul class="dropdown-menu">
+                                                            <li><a class="dropdown-item" data-bs-toggle="modal"
+                                                                    href="#delete-student">حذف</a></li>
+                                                            <li><a class="dropdown-item" href="#">التفاصيل</a></li>
+                                                            <li><a class="dropdown-item" data-bs-toggle="modal"
+                                                                    href="#edit-student">تعديل</a></li>
+                                                            <li><a class="dropdown-item" href="#">اضافة فاتورة</a></li>
+                                                            <li><a class="dropdown-item" href="#">شهادة</a></li>
+                                                        </ul>
+                                                    </div>
+
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <th scope="row">1</th>
+                                                <td>مريم حسين</td>
+                                                <td>maryam.hussein@gmail.com</td>
+                                                <td>0554567890</td>
+                                                <td>
+                                                    <div style="width: 10px; height: 10px;"
+                                                        class="spinner-border btns-add " role="status">
+                                                        <span class="visually-hidden">Loading...</span>
+                                                    </div>
+                                                    فعال
+                                                </td>
+                                                <td>
+                                                    <img class="rounded-circle" width="50"
+                                                        src="assest/images/meryem.png" alt="img">
+                                                </td>
+                                                <td>
+                                                    <div class="dropdown">
+                                                        <button class="btn btn-add  btn-sm dropdown-toggle"
+                                                            type="button" data-bs-toggle="dropdown"
+                                                            aria-expanded="false">
+                                                            العمليات
+                                                        </button>
+                                                        <ul class="dropdown-menu">
+                                                            <li><a class="dropdown-item" data-bs-toggle="modal"
+                                                                    href="#delete-student">حذف</a></li>
+                                                            <li><a class="dropdown-item" href="#">التفاصيل</a></li>
+                                                            <li><a class="dropdown-item" data-bs-toggle="modal"
+                                                                    href="#edit-student">تعديل</a></li>
+                                                            <li><a class="dropdown-item" href="#">اضافة فاتورة</a></li>
+                                                            <li><a class="dropdown-item" href="#">شهادة</a></li>
+                                                        </ul>
+                                                    </div>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <th scope="row">1</th>
+                                                <td>يوسف علي</td>
+                                                <td>youssef.ali@live.com</td>
+                                                <td>0555678901</td>
+                                                <td>
+                                                    <div style="width: 10px; height: 10px;"
+                                                        class="spinner-border  btns-ad" role="status">
+                                                        <span class="visually-hidden">Loading...</span>
+                                                    </div>
+                                                    متوقف
+                                                </td>
+                                                <td>
+                                                    <img class="rounded-circle" width="50"
+                                                        src="assest/images/yousef.png" alt="img">
+                                                </td>
+                                                <td>
+                                                    <div class="dropdown">
+                                                        <button class="btn btn-add btn-sm dropdown-toggle" type="button"
+                                                            data-bs-toggle="dropdown" aria-expanded="false">
+                                                            العمليات
+                                                        </button>
+                                                        <ul class="dropdown-menu">
+                                                            <li><a class="dropdown-item" data-bs-toggle="modal"
+                                                                    href="#delete-student">حذف</a></li>
+                                                            <li><a class="dropdown-item" href="#">التفاصيل</a></li>
+                                                            <li><a class="dropdown-item" data-bs-toggle="modal"
+                                                                    href="#edit-student">تعديل</a></li>
+                                                            <li><a class="dropdown-item" href="#">اضافة فاتورة</a></li>
+                                                            <li><a class="dropdown-item" href="#">شهادة</a></li>
+                                                        </ul>
+                                                    </div>
+
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <th scope="row">1</th>
+                                                <td>فاطمة حسن </td>
+                                                <td>fatima.hassan@gmail.com</td>
+                                                <td>0556789012 </td>
+                                                <td>
+                                                    <div style="width: 10px; height: 10px;"
+                                                        class="spinner-border btns-add " role="status">
+                                                        <span class="visually-hidden">Loading...</span>
+                                                    </div>
+                                                    فعال
+
+                                                </td>
+                                                <td>
+                                                    <img class="rounded-circle" width="50" src="assest/images/fatma.png"
+                                                        alt="img">
+                                                </td>
+                                                <td>
+                                                    <div class="dropdown">
+                                                        <button class="btn btn-add btn-sm dropdown-toggle" type="button"
+                                                            data-bs-toggle="dropdown" aria-expanded="false">
+                                                            العمليات
+                                                        </button>
+                                                        <ul class="dropdown-menu">
+                                                            <li><a class="dropdown-item" data-bs-toggle="modal"
+                                                                    href="#delete-student">حذف</a></li>
+                                                            <li><a class="dropdown-item" href="#">التفاصيل</a></li>
+                                                            <li><a class="dropdown-item" data-bs-toggle="modal"
+                                                                    href="#edit-student">تعديل</a></li>
+                                                            <li><a class="dropdown-item" href="#">اضافة فاتورة</a></li>
+                                                            <li><a class="dropdown-item" href="#">شهادة</a></li>
+                                                        </ul>
+                                                    </div>
+
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <th scope="row">1</th>
+                                                <td>أحمد محمود</td>
+                                                <td>ahmed.mahmoud@gmail.com</td>
+                                                <td>0557890123</td>
+                                                <td>
+                                                    <div style="width: 10px; height: 10px;"
+                                                        class="spinner-border btns-ad " role="status">
+                                                        <span class="visually-hidden">Loading...</span>
+                                                    </div>
+                                                    متوقف
+                                                </td>
+                                                <td>
+                                                    <img class="rounded-circle" width="50" src="assest/images/ahmed.png"
+                                                        alt="img">
+                                                </td>
+                                                <td>
+                                                    <div class="dropdown">
+                                                        <button class="btn btn-add btn-sm dropdown-toggle" type="button"
+                                                            data-bs-toggle="dropdown" aria-expanded="false">
+                                                            العمليات
+                                                        </button>
+                                                        <ul class="dropdown-menu">
+                                                            <li><a class="dropdown-item" data-bs-toggle="modal"
+                                                                    href="#delete-student">حذف</a></li>
+                                                            <li><a class="dropdown-item" href="#">التفاصيل</a></li>
+                                                            <li><a class="dropdown-item" data-bs-toggle="modal"
+                                                                    href="#edit-student">تعديل</a></li>
+                                                            <li><a class="dropdown-item" href="#">اضافة فاتورة</a></li>
+                                                            <li><a class="dropdown-item" href="#">شهادة</a></li>
+                                                        </ul>
+                                                    </div>
+
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <th scope="row">1</th>
+                                                <td>نورا كمال</td>
+                                                <td>noura.kamal@hotmail.com</td>
+                                                <td>0558901234</td>
+                                                <td>
+                                                    <div style="width: 10px; height: 10px;"
+                                                        class="spinner-border btns-add" role="status">
+                                                        <span class="visually-hidden">Loading...</span>
+                                                    </div>
+                                                    فعال
+                                                </td>
+                                                <td>
+                                                    <img class="rounded-circle" width="50" src="assest/images/nur.png"
+                                                        alt="img">
+                                                </td>
+                                                <td>
+                                                    <div class="dropdown">
+                                                        <button class="btn btn-add btn-sm dropdown-toggle" type="button"
+                                                            data-bs-toggle="dropdown" aria-expanded="false">
+                                                            العمليات
+                                                        </button>
+                                                        <ul class="dropdown-menu">
+                                                            <li><a class="dropdown-item" data-bs-toggle="modal"
+                                                                    href="#delete-student">حذف</a></li>
+                                                            <li><a class="dropdown-item" href="#">التفاصيل</a></li>
+                                                            <li><a class="dropdown-item" data-bs-toggle="modal"
+                                                                    href="#edit-student">تعديل</a></li>
+                                                            <li><a class="dropdown-item" href="#">اضافة فاتورة</a></li>
+                                                            <li><a class="dropdown-item" href="#">شهادة</a></li>
+                                                        </ul>
+                                                    </div>
+
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <th scope="row">1</th>
+                                                <td>محمد عبد الله</td>
+                                                <td>mohamed.abdullah@yahoo.com</td>
+                                                <td>0559012345</td>
+                                                <td>
+                                                    <div style="width: 10px; height: 10px;"
+                                                        class="spinner-border btns-add" role="status">
+                                                        <span class="visually-hidden">Loading...</span>
+                                                    </div>
+                                                    فعال
+                                                </td>
+                                                <td>
+                                                    <img class="rounded-circle" width="50"
+                                                        src="assest/images/mohammed.png" alt="img">
+                                                </td>
+                                                <td>
+                                                    <div class="dropdown">
+                                                        <button class="btn btn-add btn-sm dropdown-toggle" type="button"
+                                                            data-bs-toggle="dropdown" aria-expanded="false">
+                                                            العمليات
+                                                        </button>
+                                                        <ul class="dropdown-menu">
+                                                            <li><a class="dropdown-item" data-bs-toggle="modal"
+                                                                    href="#delete-student">حذف</a></li>
+                                                            <li><a class="dropdown-item" href="#">التفاصيل</a></li>
+                                                            <li><a class="dropdown-item" data-bs-toggle="modal"
+                                                                    href="#edit-student">تعديل</a></li>
+                                                            <li><a class="dropdown-item" href="#">اضافة فاتورة</a></li>
+                                                            <li><a class="dropdown-item" href="#">شهادة</a></li>
+                                                        </ul>
+                                                    </div>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <th scope="row">1</th>
+                                                <td>ليلى فارس </td>
+                                                <td>leila.fares@gmail.com</td>
+                                                <td>0550123456</td>
+                                                <td>
+                                                    <div style="width: 10px; height: 10px;"
+                                                        class="spinner-border btns-add" role="status">
+                                                        <span class="visually-hidden">Loading...</span>
+                                                    </div>
+                                                    فعال
+                                                </td>
+                                                <td>
+                                                    <img class="rounded-circle" width="50" src="assest/images/leyle.png"
+                                                        alt="img">
+                                                </td>
+                                                <td>
+                                                    <div class="dropdown">
+                                                        <button class="btn btn-add btn-sm dropdown-toggle" type="button"
+                                                            data-bs-toggle="dropdown" aria-expanded="false">
+                                                            العمليات
+                                                        </button>
+                                                        <ul class="dropdown-menu">
+                                                            <li><a class="dropdown-item" data-bs-toggle="modal"
+                                                                    href="#delete-student">حذف</a></li>
+                                                            <li><a class="dropdown-item" href="#">التفاصيل</a></li>
+                                                            <li><a class="dropdown-item" data-bs-toggle="modal"
+                                                                    href="#edit-student">تعديل</a></li>
+                                                            <li><a class="dropdown-item" href="#">اضافة فاتورة</a></li>
+                                                            <li><a class="dropdown-item" href="#">شهادة</a></li>
+                                                        </ul>
+                                                    </div>
+
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <th scope="row">1</th>
+                                                <td> عمر سامي</td>
+                                                <td>omar.sami@live.com</td>
+                                                <td>0551234560</td>
+                                                <td>
+                                                    <div style="width: 10px; height: 10px;"
+                                                        class="spinner-border btns-add" role="status">
+                                                        <span class="visually-hidden">Loading...</span>
+                                                    </div>
+                                                    فعال
+                                                </td>
+                                                <td>
+                                                    <img class="rounded-circle" width="50" src="assest/images/omar.png"
+                                                        alt="img">
+
+                                                </td>
+                                                <td>
+                                                    <div class="dropdown">
+                                                        <button class="btn btn-add  btn-sm dropdown-toggle"
+                                                            type="button" data-bs-toggle="dropdown"
+                                                            aria-expanded="false">
+                                                            العمليات
+                                                        </button>
+                                                        <ul class="dropdown-menu">
+                                                            <li><a class="dropdown-item" data-bs-toggle="modal"
+                                                                    href="#delete-student">حذف</a></li>
+                                                            <li><a class="dropdown-item" href="#">التفاصيل</a></li>
+                                                            <li><a class="dropdown-item" data-bs-toggle="modal"
+                                                                    href="#edit-student">تعديل</a></li>
+                                                            <li><a class="dropdown-item" href="#">اضافة فاتورة</a></li>
+                                                            <li><a class="dropdown-item" href="#">شهادة</a></li>
+                                                        </ul>
+                                                    </div>
+
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <th scope="row">1</th>
+                                                <td>احمد موسى</td>
+                                                <td>ahmed@gmail.com</td>
+                                                <td>05523655505</td>
+                                                <td>
+                                                    <div style="width: 10px; height: 10px;"
+                                                        class="spinner-border btns-add" role="status">
+                                                        <span class="visually-hidden">Loading...</span>
+                                                    </div>
+                                                    فعال
+                                                </td>
+                                                <td>
+                                                    <img class="rounded-circle" width="50" src="assest/images/mosa.png"
+                                                        alt="img">
+                                                </td>
+                                                <td>
+                                                    <div class="dropdown">
+                                                        <button class="btn btn-add btn-sm dropdown-toggle" type="button"
+                                                            data-bs-toggle="dropdown" aria-expanded="false">
+                                                            العمليات
+                                                        </button>
+                                                        <ul class="dropdown-menu">
+                                                            <li><a class="dropdown-item" data-bs-toggle="modal"
+                                                                    href="#delete-student">حذف</a></li>
+                                                            <li><a class="dropdown-item" href="#">التفاصيل</a></li>
+                                                            <li><a class="dropdown-item" data-bs-toggle="modal"
+                                                                    href="#edit-student">تعديل</a></li>
+                                                            <li><a class="dropdown-item" href="#">اضافة فاتورة</a></li>
+                                                            <li><a class="dropdown-item" href="#">شهادة</a></li>
+                                                        </ul>
+                                                    </div>
+
+                                                </td>
+                                            </tr>
+
+
+                                        </tbody>
+                                    </table>
+                                </div>
+
+                            </div>
+
+                        </div>
+
+
+                    </div>
+
+
+                </div>
+
+
+            </div>
+
+
+
+
+        </div>
+
+
+
+
+
+
+
+
+
+
+
+
+        <!-- start add student -->
+
+        <div class="modal fade" id="add-student" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+            <div class="modal-dialog modal-lg">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h1 class="modal-title fs-5" id="exampleModalLabel">اضافة طالب جديد</h1>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+
+
+                    <div class="modal-body">
+                        <form>
+                            <div class="row">
+                                <div class="mb-3 col ">
+                                    <label class="form-label">اسم الطالب</label>
+                                    <input type="text" class="form-control" placeholder="ادخل الاسم">
+                                </div>
+                                <div class="mb-3 col">
+                                    <label class="form-label">البريد الالكتروني</label>
+                                    <input type="text" class="form-control" placeholder="ادخل البريد">
+                                </div>
+                            </div>
+                            <div class="row">
+                                <div class="mb-3 col">
+                                    <label class="form-label">رقم الهاتف</label>
+                                    <input type="text" class="form-control" placeholder="ادخل رقم الهاتف">
+                                </div>
+                                <div class="mb-3 col">
+                                    <label class="form-label">رقم الطالب</label>
+                                    <input type="text" class="form-control" placeholder="ادخل رقم الطالب">
+                                </div>
+                            </div>
+
+                            <div>
+                                <label class="form-label">التفاصيل</label>
+                                <textarea class="form-control" name="" id=""></textarea>
+                            </div>
+                            <div class="mb-3">
+                                <label for="formFile" class="form-label">تحميل صورة الطالب</label>
+                                <input class="form-control" type="file" id="formFile">
+                            </div>
+
+
+
+
+                        </form>
+                    </div>
+
+
+
+
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-ad" data-bs-dismiss="modal">اغلاق</button>
+                        <button type="button" class="btn btn-add">حفظ بيانات الطالب</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- end add student -->
+
+
+
+        <!-- start edit student -->
+
+        <div class="modal fade" id="edit-student" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+            <div class="modal-dialog modal-lg">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h1 class="modal-title fs-5" id="exampleModalLabel">تعديل بيانات الطالب</h1>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+
+
+                    <div class="modal-body">
+                        <form>
+                            <div class="row">
+                                <div class="mb-3 col ">
+                                    <label class="form-label">اسم الطالب</label>
+                                    <input type="text" class="form-control" placeholder="ادخل الاسم">
+                                </div>
+                                <div class="mb-3 col">
+                                    <label class="form-label">البريد الالكتروني</label>
+                                    <input type="text" class="form-control" placeholder="ادخل البريد">
+                                </div>
+                            </div>
+                            <div class="row">
+                                <div class="mb-3 col">
+                                    <label class="form-label">رقم الهاتف</label>
+                                    <input type="text" class="form-control" placeholder="ادخل رقم الهاتف">
+                                </div>
+                                <div class="mb-3 col">
+                                    <label class="form-label">رقم الطالب</label>
+                                    <input type="text" class="form-control" placeholder="ادخل رقم الطالب">
+                                </div>
+                            </div>
+
+                            <div>
+                                <label class="form-label">التفاصيل</label>
+                                <textarea class="form-control" name="" id=""></textarea>
+                            </div>
+                            <div class="mb-3">
+                                <label for="formFile" class="form-label">تحميل صورة الطالب</label>
+                                <input class="form-control" type="file" id="formFile">
+                            </div>
+
+
+
+
+                        </form>
+                    </div>
+
+
+
+
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-ad" data-bs-dismiss="modal">اغلاق</button>
+                        <button type="button" class="btn btn-add">تعديل بيانات الطالب</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- end edit student -->
+
+
+        <!-- start delet student -->
+
+        <div class="modal fade" id="delete-student" tabindex="-1" aria-labelledby="exampleModalLabel"
+            aria-hidden="true">
+            <div class="modal-dialog ">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h1 class="modal-title fs-5" id="exampleModalLabel">حذف الطالب</h1>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+
+
+                    <div class="modal-body">
+                        <form>
+                            <div class="alert alert-danger">
+                                هل أنت متأكد من عملية الحذف للطالب
+                            </div>
+                            <div class="modal-footer">
+                                <button type="button" class="btn btn-ad" data-bs-dismiss="modal">نعم</button>
+                                <button type="button" class="btn btn-add">لا</button>
+                            </div>
+
+
+
+                        </form>
+                    </div>
+
+
+
+
+
+                </div>
+            </div>
+        </div>
+        <!-- end delet student -->
+        <!-- users onlins list start -->
+        <div class="offcanvas offcanvas-end" tabindex="-1" id="users-online" aria-labelledby="offcanvasExampleLabel">
+            <div class="offcanvas-header">
+                <h5 class="offcanvas-title" id="offcanvasExampleLabel">المستخدمين المتصلين</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+            </div>
+            <div class="offcanvas-body">
+
+                <div class="item-side-menu d-flex mb-3">
+                    <div class="avatar-info position-relative ">
+                        <div style="width: 10px; height: 10px;" class="spinner-border btns-add grow-user" role="status">
+                            <span class="visually-hidden">Loading...</span>
+                        </div>
+                        <img width="50" src="assest/images/avatar.jpg" alt="img">
+                        <h4>أحمد العيسى</h4>
+
+                    </div>
+
+                    <div class="contact-info">
+                        <i class="fa-brands fa-whatsapp whatsapp-icon "></i>
+                        <i class="fa-brands fa-facebook-messenger messenger-icon "></i>
+
+                    </div>
+
+                </div>
+                <div class="item-side-menu d-flex mb-3">
+                    <div class="avatar-info position-relative ">
+                        <div style="width: 10px; height: 10px;" class="spinner-border btns-add grow-user" role="status">
+                            <span class="visually-hidden">Loading...</span>
+                        </div>
+                        <img width="50" src="assest/images/NUR.jfif" alt="img">
+                        <h4>نور المحمد</h4>
+
+                    </div>
+
+                    <div class="contact-info">
+                        <i class="fa-brands fa-whatsapp whatsapp-icon "></i>
+                        <i class="fa-brands fa-facebook-messenger messenger-icon "></i>
+
+                    </div>
+
+                </div>
+                <div class="item-side-menu d-flex mb-3">
+                    <div class="avatar-info position-relative ">
+                        <div style="width: 10px; height: 10px;" class="spinner-border btns-add grow-user" role="status">
+                            <span class="visually-hidden">Loading...</span>
+                        </div>
+                        <img width="50" src="assest/images/omar.png" alt="img">
+                        <h4>عمر سعيد</h4>
+
+                    </div>
+
+                    <div class="contact-info">
+                        <i class="fa-brands fa-whatsapp whatsapp-icon "></i>
+                        <i class="fa-brands fa-facebook-messenger messenger-icon "></i>
+
+                    </div>
+
+                </div>
+                <div class="item-side-menu d-flex mb-3">
+                    <div class="avatar-info position-relative ">
+                        <div style="width: 10px; height: 10px;" class="spinner-border btns-add grow-user" role="status">
+                            <span class="visually-hidden">Loading...</span>
+                        </div>
+                        <img width="50" src="assest/images/ali.png" alt="img">
+                        <h4>علي يونس</h4>
+
+                    </div>
+
+                    <div class="contact-info">
+                        <i class="fa-brands fa-whatsapp whatsapp-icon "></i>
+                        <i class="fa-brands fa-facebook-messenger messenger-icon "></i>
+
+                    </div>
+
+                </div>
+
+
+            </div>
+        </div>
+        </div>
+
+        <!-- users onlins list end -->
+
+
+
+
+        <script src="assest/js/datatables.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/apexcharts"></script>
+        <script src="assest/js/charts.js"></script>
+        <script src="assest/js/bootstrap.js"></script>
+        <script src="assest/js/script.js"></script>
+    </body>
+
+</html>
+
+
+
+

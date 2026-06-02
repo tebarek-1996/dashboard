@@ -1,0 +1,740 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>المدونة</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+        integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="assest/css/bootstrap.css">
+    <link rel="stylesheet" href="assest/css/custom.css">
+    <link rel="stylesheet" href="assest/css/style.css">
+</head>
+
+<body>
+
+    <body>
+
+
+        <div class="main-wrapper">
+            <nav class="fixed-top">
+                <header class="header d-flex justify-content-between py-1 ">
+                    <div class="right-header d-flex align-items-center gap-3">
+                        <div class="logo d-none d-md-block">
+                            <a href="/">لوحة تحكم الأكاديمية</a>
+
+                        </div>
+                        <div class="px-3">
+                            <a href="#"> <i class="fa-solid fa-chart-bar" id="sidebar-toggle"></i></a>
+                        </div>
+                        <form action="" class=" d-none d-md-block">
+                            <input type="text" class="form-control" placeholder="ابحث في لوحة التحكم">
+                        </form>
+                    </div>
+                    <div class="left-header d-flex align-items-center gap-3 px-3">
+                        <div class="icons d-flex gap-3">
+                            <div class="messages-container position-relative messages " id="messages-container">
+                                <i class="fa-regular fa-envelope"></i>
+                                <ul class="messages-area position-absolute text-center" id="messages-area">
+                                    <div class="messages-header">
+                                        <h3>أحدث الرسائل</h3>
+                                    </div>
+                                    <li class="d-flex align-items-center justify-content-between">
+                                        <div class="d-flex gap-3 item-menu-left">
+                                            <img src="assest/images/nur.png" alt="img">
+                                            <h4>نور يونس</h4>
+                                        </div>
+                                        <i class="fa-regular fa-comment"></i>
+                                    </li>
+                                    <li class="d-flex align-items-center justify-content-between">
+                                        <div class="d-flex gap-3 item-menu-left">
+                                            <img src="assest/images/mosa.png" alt="img">
+                                            <h4>موسى حلبي</h4>
+                                        </div>
+                                        <i class="fa-regular fa-comment"></i>
+                                    </li>
+                                    <li class="d-flex align-items-center justify-content-between">
+                                        <div class="d-flex gap-3 item-menu-left">
+                                            <img src="assest/images/sara.png" alt="img">
+                                            <h4>سارة علي</h4>
+                                        </div>
+                                        <i class="fa-regular fa-comment"></i>
+                                    </li>
+                                    <li class="d-flex align-items-center justify-content-between">
+                                        <div class="d-flex gap-3 item-menu-left">
+                                            <img src="assest/images/ali.png" alt="img">
+                                            <h4>علي خطيب</h4>
+                                        </div>
+                                        <i class="fa-regular fa-comment"></i>
+                                    </li>
+
+
+                                    <div class="total-messages">
+                                        <h4><a href="">كافة الرسائل</a></h4>
+                                    </div>
+                                </ul>
+                            </div>
+
+
+                            <div class="bell-container position-relative bell" id="bell-container">
+                                <i class="fa-regular fa-bell"></i>
+                                <ul class="bell-area position-absolute " id="bell-area">
+                                    <div class="bell-header text-center">
+                                        <h3> التنبيهات</h3>
+                                    </div>
+                                    <li>
+                                        <div class="bell-head">
+                                            <h4>تم الإبلاغ عن مشكلة في الدرس رقم 3</h4>
+                                        </div>
+                                    </li>
+                                    <li>
+                                        <div class="bell-head">
+                                            <h4>تم إرسال نتائج اختبار اللغة التركية</h4>
+                                        </div>
+                                    </li>
+                                    <li>
+                                        <div class="bell-head">
+                                            <h4>طالب جديد سجل في الدورة : أحمد علي</h4>
+                                        </div>
+                                    </li>
+                                    <div class="bell-messages  d-flex align-items-center justify-content-center">
+                                        <h4><a href="">كافة التنبيهات</a></h4>
+                                        <i class="fa-solid fa-bell" style="color: gold; font-size: 18px;"></i>
+                                    </div>
+                                </ul>
+                            </div>
+
+
+                        </div>
+                        <div class="avatar">
+                            <img src="assest/images/NUR.jfif" alt="img">
+                        </div>
+                        <a data-bs-toggle="offcanvas" href="#users-online"><i
+                                class="fa-solid fa-bars-staggered active-users"></i> </a>
+                    </div>
+                </header>
+            </nav>
+
+
+
+            <div class="sidebar" id="sidebar">
+                <div class="profile">
+
+                    <img src="assest/images/NUR.jfif" alt="img " width="80">
+                    <h3>نور المحمد</h3>
+                </div>
+                <ul class="ul-sidebar">
+                    <li class="mb-2 active">
+                        <i class="fa-solid fa-house-user fs-5"></i>
+                        <a href="index.html" class="m-r-10">الصفحة الرئيسية</a>
+                    </li>
+                    <li class="mb-2">
+                        <i class="fas fa-clipboard-list"></i>
+                        <a href="" class="m-r-10">الكورسات</a>
+                    </li>
+
+
+                    <li class="mb-2">
+                        <i class="fas fa-user-graduate"></i>
+                        <a href="students.html" class="m-r-10">كافة الطلاب</a>
+                    </li>
+                    <li class="mb-2">
+                        <i class="fas fa-chalkboard-teacher"></i>
+                        <a href="" class="m-r-10">المدرسين</a>
+                    </li>
+                    </li>
+                    <li class="mb-2">
+                        <i class="fas fa-users-cog"></i>
+                        <a href="" class="m-r-10">المستخدمون</a>
+                    </li>
+                    <li class="mb-2">
+                        <i class="fas fa-users-cog"></i>
+                        <a href="blog.html" class="m-r-10">المدونة</a>
+                    </li>
+
+                    </li>
+                    <li class="mb-2">
+                        <i class="fas fa-cog"></i>
+                        <a href="" class="m-r-10">الإعدادات</a>
+                    </li>
+                    </li>
+                    <li class="mb-2">
+                        <i class="fas fa-key"></i>
+                        <a href="" class="m-r-10">الصلاحيات</a>
+                    </li>
+
+
+
+
+                </ul>
+            </div>
+            <div class="content p-3" id="content">
+                <div class="inner-content">
+                    <div class="container-fluid">
+                        <h4>كافة التدوينات</h4>
+                        <a href="add-post.html" type="button" class="btn btn-add mb-2">
+                            اضافة تدوينة جديدة
+                        </a>
+                        <div class="row">
+                            <div class="col">
+                                <div class="card p-3">
+
+                                    <table id="example" class="table table-hover table-striped display">
+                                        <thead>
+                                            <tr>
+                                                <th scope="col">#</th>
+                                                <th scope="col">عنوان المقال</th>
+                                                <th scope="col">التصنيف</th>
+                                                <th scope="col">تاريخ النشر</th>
+                                                <th scope="col">الحالة</th>
+
+                                                <th scope="col">العمليات</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+
+                                            <tr>
+                                                <th scope="row">1</th>
+                                                <td>أحدث طرق التدريس </td>
+                                                <td>تربية وتعليم</td>
+
+                                                <td>2/3/2025</td>
+                                                <td>
+                                                    <div style="width: 10px; height: 10px;"
+                                                        class="spinner-border btns-add " role="status">
+                                                        <span class="visually-hidden">Loading...</span>
+                                                    </div>
+                                                    فعال
+                                                </td>
+
+                                                <td>
+                                                    <div class="dropdown">
+                                                        <button class="btn  btn-add btn-sm dropdown-toggle"
+                                                            type="button" data-bs-toggle="dropdown"
+                                                            aria-expanded="false">
+                                                            العمليات
+                                                        </button>
+                                                        <ul class="dropdown-menu">
+                                                            <li><a class="dropdown-item" data-bs-toggle="modal"
+                                                                    href="#delete-blog">حذف التدوينة</a></li>
+                                                            <li><a class="dropdown-item" href="#">عرض التدوينة</a></li>
+                                                            <li><a class="dropdown-item" data-bs-toggle="modal"
+                                                                    href="#edit-student">تعديل</a></li>
+
+                                                        </ul>
+                                                    </div>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <th scope="row">1</th>
+                                                <td>التعليم عن بعد</td>
+                                                <td>التعليم العالي</td>
+                                                <td>15/4/2025</td>
+                                                <td>
+                                                    <div style="width: 10px; height: 10px;"
+                                                        class="spinner-border btns-add " role="status">
+                                                        <span class="visually-hidden">Loading...</span>
+                                                    </div>
+                                                    فعال
+
+                                                </td>
+
+                                                <td>
+                                                    <div class="dropdown">
+                                                        <button class="btn btn-add btn-sm dropdown-toggle" type="button"
+                                                            data-bs-toggle="dropdown" aria-expanded="false">
+                                                            العمليات
+                                                        </button>
+                                                        <ul class="dropdown-menu">
+                                                            <li><a class="dropdown-item" data-bs-toggle="modal"
+                                                                    href="#delete-blog">حذف التدوينة</a></li>
+                                                            <li><a class="dropdown-item" href="#">عرض التدوينة</a></li>
+                                                            <li><a class="dropdown-item" data-bs-toggle="modal"
+                                                                    href="#edit-student">تعديل</a></li>
+
+                                                        </ul>
+                                                    </div>
+
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <th scope="row">1</th>
+                                                <td>التفكير النقدي</td>
+                                                <td>تطوير المناهج</td>
+                                                <td>28/5/2025</td>
+                                                <td>
+                                                    <div style="width: 10px; height: 10px;"
+                                                        class="spinner-border  btns-add" role="status">
+                                                        <span class="visually-hidden">Loading...</span>
+                                                    </div>
+                                                    فعال
+                                                </td>
+
+                                                <td>
+                                                    <div class="dropdown">
+                                                        <button class="btn btn-add btn-sm dropdown-toggle" type="button"
+                                                            data-bs-toggle="dropdown" aria-expanded="false">
+                                                            العمليات
+                                                        </button>
+                                                        <ul class="dropdown-menu">
+                                                            <li><a class="dropdown-item" data-bs-toggle="modal"
+                                                                    href="#delete-blog">حذف التدوينة</a></li>
+                                                            <li><a class="dropdown-item" href="#">عرض التدوينة</a></li>
+                                                            <li><a class="dropdown-item" data-bs-toggle="modal"
+                                                                    href="#edit-student">تعديل</a></li>
+
+                                                        </ul>
+                                                    </div>
+
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <th scope="row">1</th>
+                                                <td>الذكاء الاصطناعي والتعليم</td>
+                                                <td>تكنولوجيا التعليم</td>
+                                                <td>10/6/2025</td>
+                                                <td>
+                                                    <div style="width: 10px; height: 10px;"
+                                                        class="spinner-border btns-add " role="status">
+                                                        <span class="visually-hidden">Loading...</span>
+                                                    </div>
+                                                    فعال
+                                                </td>
+
+                                                <td>
+                                                    <div class="dropdown">
+                                                        <button class="btn btn-add btn-sm dropdown-toggle" type="button"
+                                                            data-bs-toggle="dropdown" aria-expanded="false">
+                                                            العمليات
+                                                        </button>
+                                                        <ul class="dropdown-menu">
+                                                            <li><a class="dropdown-item" data-bs-toggle="modal"
+                                                                    href="#delete-blog">حذف التدوينة</a></li>
+                                                            <li><a class="dropdown-item" href="#">عرض التدوينة</a></li>
+                                                            <li><a class="dropdown-item" data-bs-toggle="modal"
+                                                                    href="#edit-student">تعديل</a></li>
+
+                                                        </ul>
+                                                    </div>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <th scope="row">1</th>
+                                                <td>التعليم النظري والعملي</td>
+                                                <td>التعليم المهني</td>
+                                                <td>22/7/2025</td>
+                                                <td>
+                                                    <div style="width: 10px; height: 10px;"
+                                                        class="spinner-border  btns-ad " role="status">
+                                                        <span class="visually-hidden">Loading...</span>
+                                                    </div>
+                                                    متوقف
+                                                </td>
+
+                                                <td>
+                                                    <div class="dropdown">
+                                                        <button class="btn btn-add btn-sm dropdown-toggle" type="button"
+                                                            data-bs-toggle="dropdown" aria-expanded="false">
+                                                            العمليات
+                                                        </button>
+                                                        <ul class="dropdown-menu">
+                                                            <li><a class="dropdown-item" data-bs-toggle="modal"
+                                                                    href="#delete-blog">حذف التدوينة</a></li>
+                                                            <li><a class="dropdown-item" href="#">عرض التدوينة</a></li>
+                                                            <li><a class="dropdown-item" data-bs-toggle="modal"
+                                                                    href="#edit-student">تعديل</a></li>
+
+                                                        </ul>
+                                                    </div>
+
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <th scope="row">1</th>
+                                                <td>التحضير للامتحانات</td>
+                                                <td>نصائح دراسية</td>
+                                                <td>5/8/2025 </td>
+                                                <td>
+                                                    <div style="width: 10px; height: 10px;"
+                                                        class="spinner-border  btns-add" role="status">
+                                                        <span class="visually-hidden">Loading...</span>
+                                                    </div>
+                                                    فعال
+
+                                                </td>
+
+                                                <td>
+                                                    <div class="dropdown">
+                                                        <button class="btn btn-add btn-sm dropdown-toggle" type="button"
+                                                            data-bs-toggle="dropdown" aria-expanded="false">
+                                                            العمليات
+                                                        </button>
+                                                        <ul class="dropdown-menu">
+                                                            <li><a class="dropdown-item" data-bs-toggle="modal"
+                                                                    href="#delete-blog">حذف التدوينة</a></li>
+                                                            <li><a class="dropdown-item" href="#">عرض التدوينة</a></li>
+                                                            <li><a class="dropdown-item" data-bs-toggle="modal"
+                                                                    href="#edit-student">تعديل</a></li>
+
+                                                        </ul>
+                                                    </div>
+
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <th scope="row">1</th>
+                                                <td>البيئة المدرسية</td>
+                                                <td>علم النفس التربوي</td>
+                                                <td>18/9/2025</td>
+                                                <td>
+                                                    <div style="width: 10px; height: 10px;"
+                                                        class="spinner-border btns-ad " role="status">
+                                                        <span class="visually-hidden">Loading...</span>
+                                                    </div>
+                                                    متوقف
+                                                </td>
+
+                                                <td>
+                                                    <div class="dropdown">
+                                                        <button class="btn btn-add btn-sm dropdown-toggle" type="button"
+                                                            data-bs-toggle="dropdown" aria-expanded="false">
+                                                            العمليات
+                                                        </button>
+                                                        <ul class="dropdown-menu">
+                                                            <li><a class="dropdown-item" data-bs-toggle="modal"
+                                                                    href="#delete-blog">حذف التدوينة</a></li>
+                                                            <li><a class="dropdown-item" href="#">عرض التدوينة</a></li>
+                                                            <li><a class="dropdown-item" data-bs-toggle="modal"
+                                                                    href="#edit-student">تعديل</a></li>
+
+                                                        </ul>
+                                                    </div>
+
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <th scope="row">1</th>
+                                                <td>المدارس الذكية</td>
+                                                <td>التعليم المستقبلي</td>
+                                                <td>1/10/2025</td>
+                                                <td>
+                                                    <div style="width: 10px; height: 10px;"
+                                                        class="spinner-border  btns-add" role="status">
+                                                        <span class="visually-hidden">Loading...</span>
+                                                    </div>
+                                                    فعال
+                                                </td>
+
+                                                <td>
+                                                    <div class="dropdown">
+                                                        <button class="btn btn-add btn-sm dropdown-toggle" type="button"
+                                                            data-bs-toggle="dropdown" aria-expanded="false">
+                                                            العمليات
+                                                        </button>
+                                                        <ul class="dropdown-menu">
+                                                            <li><a class="dropdown-item" data-bs-toggle="modal"
+                                                                    href="#delete-blog">حذف التدوينة</a></li>
+                                                            <li><a class="dropdown-item" href="#">عرض التدوينة</a></li>
+                                                            <li><a class="dropdown-item" data-bs-toggle="modal"
+                                                                    href="#edit-student">تعديل</a></li>
+
+                                                        </ul>
+                                                    </div>
+
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <th scope="row">1</th>
+                                                <td>مهارات الأطفال اللغوية</td>
+                                                <td>التعليم المبكر</td>
+                                                <td>14/11/2025</td>
+                                                <td>
+                                                    <div style="width: 10px; height: 10px;"
+                                                        class="spinner-border  btns-add " role="status">
+                                                        <span class="visually-hidden">Loading...</span>
+                                                    </div>
+                                                    فعال
+                                                </td>
+
+                                                <td>
+                                                    <div class="dropdown">
+                                                        <button class="btn btn-add btn-sm dropdown-toggle" type="button"
+                                                            data-bs-toggle="dropdown" aria-expanded="false">
+                                                            العمليات
+                                                        </button>
+                                                        <ul class="dropdown-menu">
+                                                            <li><a class="dropdown-item" data-bs-toggle="modal"
+                                                                    href="#delete-blog">حذف التدوينة</a></li>
+                                                            <li><a class="dropdown-item" href="#">عرض التدوينة</a></li>
+                                                            <li><a class="dropdown-item" data-bs-toggle="modal"
+                                                                    href="#edit-student">تعديل</a></li>
+
+                                                        </ul>
+                                                    </div>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <th scope="row">1</th>
+                                                <td>تبادل الطلاب</td>
+                                                <td>فرص دراسية</td>
+                                                <td>27/11/2025</td>
+                                                <td>
+                                                    <div style="width: 10px; height: 10px;"
+                                                        class="spinner-border  btns-add " role="status">
+                                                        <span class="visually-hidden">Loading...</span>
+                                                    </div>
+                                                    فعال
+                                                </td>
+
+                                                <td>
+                                                    <div class="dropdown">
+                                                        <button class="btn btn-add btn-sm dropdown-toggle" type="button"
+                                                            data-bs-toggle="dropdown" aria-expanded="false">
+                                                            العمليات
+                                                        </button>
+                                                        <ul class="dropdown-menu">
+                                                            <li><a class="dropdown-item" data-bs-toggle="modal"
+                                                                    href="#delete-blog">حذف التدوينة</a></li>
+                                                            <li><a class="dropdown-item" href="#">عرض التدوينة</a></li>
+                                                            <li><a class="dropdown-item" data-bs-toggle="modal"
+                                                                    href="#edit-student">تعديل</a></li>
+
+                                                        </ul>
+                                                    </div>
+
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <th scope="row">1</th>
+                                                <td>الأنشطة اللاصفية </td>
+                                                <td>أنشطة مدرسية</td>
+                                                <td>10/12/2025</td>
+                                                <td>
+                                                    <div style="width: 10px; height: 10px;"
+                                                        class="spinner-border btns-add  " role="status">
+                                                        <span class="visually-hidden">Loading...</span>
+                                                    </div>
+                                                    فعال
+                                                </td>
+
+                                                <td>
+                                                    <div class="dropdown">
+                                                        <button class="btn btn-add btn-sm dropdown-toggle" type="button"
+                                                            data-bs-toggle="dropdown" aria-expanded="false">
+                                                            العمليات
+                                                        </button>
+                                                        <ul class="dropdown-menu">
+                                                            <li><a class="dropdown-item" data-bs-toggle="modal"
+                                                                    href="#delete-blog">حذف التدوينة</a></li>
+                                                            <li><a class="dropdown-item" href="#">عرض التدوينة</a></li>
+                                                            <li><a class="dropdown-item" data-bs-toggle="modal"
+                                                                    href="#edit-student">تعديل</a></li>
+
+                                                        </ul>
+                                                    </div>
+
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <th scope="row">1</th>
+                                                <td>التعليم الدامج</td>
+                                                <td>التعليم الدامج</td>
+                                                <td>24/12/2025</td>
+                                                <td>
+                                                    <div style="width: 10px; height: 10px;"
+                                                        class="spinner-border btns-add " role="status">
+                                                        <span class="visually-hidden">Loading...</span>
+                                                    </div>
+                                                    فعال
+                                                </td>
+
+                                                <td>
+                                                    <div class="dropdown">
+                                                        <button class="btn btn-add btn-warning btn-sm dropdown-toggle"
+                                                            type="button" data-bs-toggle="dropdown"
+                                                            aria-expanded="false">
+                                                            العمليات
+                                                        </button>
+                                                        <ul class="dropdown-menu">
+                                                            <li><a class="dropdown-item" data-bs-toggle="modal"
+                                                                    href="#delete-blog">حذف التدوينة</a></li>
+                                                            <li><a class="dropdown-item" href="#">عرض التدوينة</a></li>
+                                                            <li><a class="dropdown-item" data-bs-toggle="modal"
+                                                                    href="#edit-student">تعديل</a></li>
+
+                                                        </ul>
+                                                    </div>
+
+                                                </td>
+                                            </tr>
+
+
+                                        </tbody>
+                                    </table>
+                                </div>
+
+                            </div>
+
+                        </div>
+
+
+                    </div>
+
+
+                </div>
+
+
+            </div>
+
+
+
+
+        </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        <!-- start delet student -->
+
+        <div class="modal fade" id="delete-blog" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+            <div class="modal-dialog ">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h1 class="modal-title fs-5" id="exampleModalLabel">حذف التدوينة</h1>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+
+
+                    <div class="modal-body">
+                        <form>
+                            <div class="alert alert-danger">
+                                هل أنت متأكد من عملية الحذف للتدوينة
+                            </div>
+                            <div class="modal-footer">
+                                <button type="button" class="btn btn-ad" data-bs-dismiss="modal">نعم</button>
+                                <button type="button" class="btn btn-add">لا</button>
+                            </div>
+
+
+
+                        </form>
+                    </div>
+
+
+
+
+
+                </div>
+            </div>
+        </div>
+        <!-- end delet student -->
+        <!-- users onlins list start -->
+        <div class="offcanvas offcanvas-end" tabindex="-1" id="users-online" aria-labelledby="offcanvasExampleLabel">
+            <div class="offcanvas-header">
+                <h5 class="offcanvas-title" id="offcanvasExampleLabel">المستخدمين المتصلين</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+            </div>
+            <div class="offcanvas-body">
+
+                <div class="item-side-menu d-flex mb-3">
+                    <div class="avatar-info position-relative ">
+                        <div style="width: 10px; height: 10px;" class="spinner-border btns-add grow-user" role="status">
+                            <span class="visually-hidden">Loading...</span>
+                        </div>
+                        <img width="50" src="assest/images/avatar.jpg" alt="img">
+                        <h4>أحمد العيسى</h4>
+
+                    </div>
+
+                    <div class="contact-info">
+                        <i class="fa-brands fa-whatsapp whatsapp-icon "></i>
+                        <i class="fa-brands fa-facebook-messenger messenger-icon "></i>
+
+                    </div>
+
+                </div>
+                <div class="item-side-menu d-flex mb-3">
+                    <div class="avatar-info position-relative ">
+                        <div style="width: 10px; height: 10px;" class="spinner-border btns-add grow-user" role="status">
+                            <span class="visually-hidden">Loading...</span>
+                        </div>
+                        <img width="50" src="assest/images/NUR.jfif" alt="img">
+                        <h4>نور المحمد</h4>
+
+                    </div>
+
+                    <div class="contact-info">
+                        <i class="fa-brands fa-whatsapp whatsapp-icon "></i>
+                        <i class="fa-brands fa-facebook-messenger messenger-icon "></i>
+
+                    </div>
+
+                </div>
+                <div class="item-side-menu d-flex mb-3">
+                    <div class="avatar-info position-relative ">
+                        <div style="width: 10px; height: 10px;" class="spinner-border btns-add grow-user" role="status">
+                            <span class="visually-hidden">Loading...</span>
+                        </div>
+                        <img width="50" src="assest/images/omar.png" alt="img">
+                        <h4>عمر سعيد</h4>
+
+                    </div>
+
+                    <div class="contact-info">
+                        <i class="fa-brands fa-whatsapp whatsapp-icon "></i>
+                        <i class="fa-brands fa-facebook-messenger messenger-icon "></i>
+
+                    </div>
+
+                </div>
+                <div class="item-side-menu d-flex mb-3">
+                    <div class="avatar-info position-relative ">
+                        <div style="width: 10px; height: 10px;" class="spinner-border btns-add grow-user" role="status">
+                            <span class="visually-hidden">Loading...</span>
+                        </div>
+                        <img width="50" src="assest/images/ali.png" alt="img">
+                        <h4>علي يونس</h4>
+
+                    </div>
+
+                    <div class="contact-info">
+                        <i class="fa-brands fa-whatsapp whatsapp-icon "></i>
+                        <i class="fa-brands fa-facebook-messenger messenger-icon "></i>
+
+                    </div>
+
+                </div>
+
+
+            </div>
+        </div>
+        </div>
+
+        <!-- users onlins list end -->
+
+
+
+        <script src="assest/js/datatables.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/apexcharts"></script>
+        <script src="assest/js/charts.js"></script>
+        <script src="assest/js/bootstrap.js"></script>
+        <script src="assest/js/script.js"></script>
+    </body>
+
+</html>
